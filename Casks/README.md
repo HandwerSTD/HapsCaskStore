@@ -78,7 +78,7 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | `venhm` | 1.0.11 | VenHM | `CangShui/VenHM` |
 | `vhome-release` | 2.6.14 | VHome (vae＋) | `muleos/VHome-release` |
 | `videojx` | HM | 影视链 | `xiaomoHM/videoJX` |
-| `view-public` | 1.8.3 | 微博 | `wuqiangroy/view-public` |
+| `view-public` | 1.9.0 | 微博 | `wuqiangroy/view-public` |
 | `winehua` | 1.0.32 | 万花 | `winehua/WineHua` |
 | `wpixelgram-for-harmonyos` | 0.1.0 | Wpixelgram | `1055235342/Wpixelgram-for-HarmonyOS` |
 | `yourpipe` | 0.7.2-1000035 | YourPipe | `Ember5843/YourPipe` |
@@ -105,7 +105,7 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | `hey` | 1.3.4 | Hey | `xiaoli8571/Hey` |
 | `homenapod` | 1.0.19 | HomenaPod | `TomoeMami/HomenaPod` |
 | `homowarden` | 2.0.4 | Homowarden | `DreamistW/Homowarden` |
-| `immich-ohos` | 3.3.5 | immich | `dgh1818/immich_ohos` |
+| `immich-ohos` | 3.4.2 | immich | `dgh1818/immich_ohos` |
 | `legado-harmony` | 1.0.6.218 | 开源阅读 | `mgz0227/legado-Harmony` |
 | `livify-ohos` | 1.1.0 | 聚映 | `yabi-zzh/livify-ohos` |
 | `localsend-ohos` | 1.17.2 | LocalSend | `Aloereed/localsend-ohos` |
@@ -118,7 +118,7 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | `nipaplay-reload` | 2.0.0 | NipaPlay | `AimesSoft/NipaPlay-Reload` |
 | `ohentai` | 0.5.4 | Ohentai | `Ibukitofu/Ohentai` |
 | `petrelgram` | 1.6.4 | Petrelgram | `miramira8295/Petrelgram` |
-| `picacomic-ohos` | 5.1.1 | Pica Comic | `nimmi114514/PicaComic_ohos` |
+| `picacomic-ohos` | 5.1.3 | Pica Comic | `nimmi114514/PicaComic_ohos` |
 | `pinmony` | 3.1.0 | Pinmony | `Torotar/Pinmony` |
 | `pixez-flutter-ohos` | 0.9.114 | PixEz | `bgli100/pixez-flutter-ohos` |
 | `pokedex-next` | 1.0.0 | 宝可梦图鉴 | `Luxcis/Pokedex_Next` |

@@ -1,6 +1,6 @@
 cask "picacomic-ohos" do
-  version "5.1.1"
-  sha256 arm64_linux: "5e1eda77a187970489c4a133aedd395953ba3ffabfbb08d540dc5defda450e65"
+  version "5.1.3"
+  sha256 arm64_linux: "c928a1cdab4b20aba9a4965285c4fb8d5404d8885c441ffe325584e5b8ade066"
 
   url "https://github.com/nimmi114514/PicaComic_ohos/releases/download/v#{version}/entry-default-unsigned.hap"
   name "Pica Comic"

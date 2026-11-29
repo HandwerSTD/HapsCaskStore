@@ -1,8 +1,8 @@
 cask "piliplus" do
   version "2.2.1"
-  sha256 arm64_linux: "7183a5bbda5938c47ab7acc3616a7b940030e4dd13b855aa91ac4274427f12d1"
+  sha256 arm64_linux: "7ecf3c1452a9531b7e2772dcb538ecbbbffb5e548570f30aec5b7448fd39c40c"
 
-  url "https://github.com/dev4harmony/PiliPlus/releases/download/#{version}-ohos-3/PiliPlus_ohos_2.2.1-ohos-3_unsigned.hap"
+  url "https://github.com/dev4harmony/PiliPlus/releases/download/#{version}-ohos-4/PiliPlus_ohos_2.2.1-ohos-4_unsigned.hap"
   name "PiliPlus"
   desc "BiliBili第三方客户端"
   homepage "https://github.com/dev4harmony/PiliPlus"
@@ -16,5 +16,5 @@ cask "piliplus" do
   depends_on :linux
   container type: :naked
 
-  ohos_app "PiliPlus_ohos_2.2.1-ohos-3_unsigned.hap"
+  ohos_app "PiliPlus_ohos_2.2.1-ohos-4_unsigned.hap"
 end
