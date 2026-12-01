@@ -40,7 +40,7 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | `hapapp` | 1.7.4 | ClashBox | `xiaobaigroup/hapapp` |
 | `hapstore` | 1.0.2 | HapStore | `zhailinlang/hapstore` |
 | `harmonic` | 2.1.7 | Harmonic | `shanyan-wcx/Harmonic` |
-| `harmonyx` | 4.2.5 | Harmony X | `haohaoai0/HarmonyX` |
+| `harmonyx` | 4.2.8 | Harmony X | `haohaoai0/HarmonyX` |
 | `hlib` | 1.0.1 | 海阅 | `LZZLHY/hlib` |
 | `hmos-qwitter` | 0.4.102 | Qwitter | `llnode/hmos-qwitter` |
 | `home-cloud-shield` | 0.1.4 | 栖云盾 | `Tlntin/home-cloud-shield` |
@@ -48,7 +48,7 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | `hx360e` | 1.0.2 | HX360E | `1440196924/HX360E` |
 | `jellyfin-harmonyos` | 1.0.4 | JellyFin | `chashaochang/JellyFin_HarmonyOS` |
 | `kazumi` | 2.4.6 | Kazumi | `ErBWs/Kazumi` |
-| `koma` | 1.6.4 | Koma | `honjow/Koma` |
+| `koma` | 1.7.0 | Koma | `honjow/Koma` |
 | `libretv-for-harmonyos` | 2.3.6 | LibreTV | `panhaichen-creator/LibreTV-for-HarmonyOS` |
 | `linysbrowser-next` | 2.1.1 | 冲浪喵 | `awaLiny2333/LinysBrowser_NEXT` |
 | `lnga-harmony` | 1.3.2 | LNGA | `apap6628114/lnga_harmony` |
@@ -66,12 +66,12 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | `noyacg` | 1.0.1 | NoyACG | `Oearawa/NoyACG` |
 | `ohsidian` | latest | OHsidian | `HanversionOvO/OHSidian` |
 | `pilinara` | 2.6.2 | PiliNara | `dev4harmony/PiliNara` |
-| `pilink` | 1.1.9 | Pilink | `chai2shi-spec/pilink` |
+| `pilink` | 1.2.0 | Pilink | `chai2shi-spec/pilink` |
 | `piliplus` | 2.2.1 | PiliPlus | `dev4harmony/PiliPlus` |
 | `piliplusx` | 1.1.6.4 | PiliPlusX | `cnctem/PiliPlusX` |
 | `pilipro` | 2.2.1 | PiliPro | `Oearawa/PiliPro` |
 | `quietstart` | 1.3.2 | 轻启 | `thx853068675-dev/quietstart` |
-| `s1-orange` | 1.5.2 | S1 Orange | `wly5556/S1-Orange` |
+| `s1-orange` | 1.5.3 | S1 Orange | `wly5556/S1-Orange` |
 | `tailscale-ohos` | 0.3.19 | Tailscale | `flypigJ/Tailscale-OHOS` |
 | `tiktoh` | 0.3.3 | TikToh | `DUDUXXR2/tiktoh` |
 | `tunnelark` | 1.1.3 | 隧舟 TunnelArk | `RockyMtnWolf/TunnelArk` |
@@ -117,9 +117,9 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | `niceleep` | 1.1.0 | 响入睡 | `qinshah/niceleep` |
 | `nipaplay-reload` | 2.0.0 | NipaPlay | `AimesSoft/NipaPlay-Reload` |
 | `ohentai` | 0.5.4 | Ohentai | `Ibukitofu/Ohentai` |
-| `petrelgram` | 1.6.4 | Petrelgram | `miramira8295/Petrelgram` |
+| `petrelgram` | 1.6.5 | Petrelgram | `miramira8295/Petrelgram` |
 | `picacomic-ohos` | 5.1.3 | Pica Comic | `nimmi114514/PicaComic_ohos` |
-| `pinmony` | 3.1.0 | Pinmony | `Torotar/Pinmony` |
+| `pinmony` | 3.2.0 | Pinmony | `Torotar/Pinmony` |
 | `pixez-flutter-ohos` | 0.9.114 | PixEz | `bgli100/pixez-flutter-ohos` |
 | `pokedex-next` | 1.0.0 | 宝可梦图鉴 | `Luxcis/Pokedex_Next` |
 | `shuati` | ShuaTi | 刷题宝 | `xiaomoHM/ShuaTi` |

@@ -1,8 +1,8 @@
 cask "harmonyx" do
-  version "4.2.5"
-  sha256 arm64_linux: "71a39f0cbf2fac7750f57ac0a7d4609f16fa843366a17b146fec234e45b93bda"
+  version "4.2.8"
+  sha256 arm64_linux: "55521143077488860ecd110b0b1b28e43341d018be9e28c622ca64b75a3aba35"
 
-  url "https://github.com/haohaoai0/HarmonyX/releases/download/v#{version}/HarmonyX-v4.2.5-unsigned.hap"
+  url "https://github.com/haohaoai0/HarmonyX/releases/download/v#{version}/HarmonyX-v4.2.8-unsigned.hap"
   name "Harmony X"
   desc "面向 HarmonyOS 的原生 X 客户端"
   homepage "https://github.com/haohaoai0/HarmonyX"
@@ -16,5 +16,5 @@ cask "harmonyx" do
   depends_on :linux
   container type: :naked
 
-  ohos_app "HarmonyX-v4.2.5-unsigned.hap"
+  ohos_app "HarmonyX-v4.2.8-unsigned.hap"
 end
