@@ -1,8 +1,8 @@
 cask "tiktoh" do
-  version "0.3.3"
-  sha256 arm64_linux: "206be97898839bc095408e25d95a6d2b437f7cf36ea33ddf3203fca1f4e552b7"
+  version "0.3.4"
+  sha256 arm64_linux: "c59efea4538bdf88d65d5954b05934cd30ab8278a193476fe1a236a9e68b3c96"
 
-  url "https://github.com/DUDUXXR2/tiktoh/releases/download/v#{version}/TikToh-0.3.3-unsigned.hap"
+  url "https://github.com/DUDUXXR2/tiktoh/releases/download/v#{version}/TikToh-0.3.4-unsigned.hap"
   name "TikToh"
   desc "鸿蒙短视频客户端，支持 TikTok 与抖音浏览"
   homepage "https://github.com/DUDUXXR2/tiktoh"
@@ -16,5 +16,5 @@ cask "tiktoh" do
   depends_on :linux
   container type: :naked
 
-  ohos_app "TikToh-0.3.3-unsigned.hap"
+  ohos_app "TikToh-0.3.4-unsigned.hap"
 end

@@ -1,8 +1,8 @@
 cask "s1-orange" do
-  version "1.5.3"
-  sha256 arm64_linux: "788c53941edc7a090508a45880e1376063875a8205552c84667c1e79c8062d4a"
+  version "1.5.5"
+  sha256 arm64_linux: "abc7e9755dd4e3a89f1b98a2dcdec37c40aa1bf5577bd9471d8ff48cb60de529"
 
-  url "https://github.com/wly5556/S1-Orange/releases/download/v#{version}/S1-Orange-unsigned.1.5.3.hap"
+  url "https://github.com/wly5556/S1-Orange/releases/download/v#{version}/S1-Orange-unsigned.1.5.5.hap"
   name "S1 Orange"
   desc "一款专为鸿蒙Next平台开发的 stage1st.com 论坛移动客户端"
   homepage "https://github.com/wly5556/S1-Orange"
@@ -16,5 +16,5 @@ cask "s1-orange" do
   depends_on :linux
   container type: :naked
 
-  ohos_app "S1-Orange-unsigned.1.5.3.hap"
+  ohos_app "S1-Orange-unsigned.1.5.5.hap"
 end

@@ -27,7 +27,7 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | `aira-browser` | 3.9.7 | Aira | `mason173/aira-browser` |
 | `amcl` | 1.0.8 | AMCL | `LZZLHY/amcl` |
 | `anich` | 1.5.28 | AniCh | `Sle2p/AniCh` |
-| `arkclash` | 0.6.4 | ArkClash | `VOD-Studio/ArkClash` |
+| `arkclash` | 0.6.5 | ArkClash | `VOD-Studio/ArkClash` |
 | `audiobookshelf-harmonyos` | 2.3.0 | Harmshelf | `shanyan-wcx/Audiobookshelf-HarmonyOS` |
 | `bettbox` | 1.19.8 | Bettbox | `htoay/Bettbox` |
 | `bika-harmonyos` | 1.5.3 | 哔咔 | `LoMoCatAp/Bika-HarmonyOS` |
@@ -48,7 +48,7 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | `hx360e` | 1.0.2 | HX360E | `1440196924/HX360E` |
 | `jellyfin-harmonyos` | 1.0.4 | JellyFin | `chashaochang/JellyFin_HarmonyOS` |
 | `kazumi` | 2.4.6 | Kazumi | `ErBWs/Kazumi` |
-| `koma` | 1.7.0 | Koma | `honjow/Koma` |
+| `koma` | 1.7.2 | Koma | `honjow/Koma` |
 | `libretv-for-harmonyos` | 2.3.6 | LibreTV | `panhaichen-creator/LibreTV-for-HarmonyOS` |
 | `linysbrowser-next` | 2.1.1 | 冲浪喵 | `awaLiny2333/LinysBrowser_NEXT` |
 | `lnga-harmony` | 1.3.2 | LNGA | `apap6628114/lnga_harmony` |
@@ -66,14 +66,14 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | `noyacg` | 1.0.1 | NoyACG | `Oearawa/NoyACG` |
 | `ohsidian` | latest | OHsidian | `HanversionOvO/OHSidian` |
 | `pilinara` | 2.6.2 | PiliNara | `dev4harmony/PiliNara` |
-| `pilink` | 1.2.0 | Pilink | `chai2shi-spec/pilink` |
+| `pilink` | 1.2.1 | Pilink | `chai2shi-spec/pilink` |
 | `piliplus` | 2.2.1 | PiliPlus | `dev4harmony/PiliPlus` |
 | `piliplusx` | 1.1.6.4 | PiliPlusX | `cnctem/PiliPlusX` |
 | `pilipro` | 2.2.1 | PiliPro | `Oearawa/PiliPro` |
 | `quietstart` | 1.3.2 | 轻启 | `thx853068675-dev/quietstart` |
-| `s1-orange` | 1.5.3 | S1 Orange | `wly5556/S1-Orange` |
+| `s1-orange` | 1.5.5 | S1 Orange | `wly5556/S1-Orange` |
 | `tailscale-ohos` | 0.3.19 | Tailscale | `flypigJ/Tailscale-OHOS` |
-| `tiktoh` | 0.3.3 | TikToh | `DUDUXXR2/tiktoh` |
+| `tiktoh` | 0.3.4 | TikToh | `DUDUXXR2/tiktoh` |
 | `tunnelark` | 1.1.3 | 隧舟 TunnelArk | `RockyMtnWolf/TunnelArk` |
 | `venhm` | 1.0.11 | VenHM | `CangShui/VenHM` |
 | `vhome-release` | 2.6.14 | VHome (vae＋) | `muleos/VHome-release` |
@@ -105,7 +105,6 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | `hey` | 1.3.4 | Hey | `xiaoli8571/Hey` |
 | `homenapod` | 1.0.19 | HomenaPod | `TomoeMami/HomenaPod` |
 | `homowarden` | 2.0.4 | Homowarden | `DreamistW/Homowarden` |
-| `immich-ohos` | 3.4.2 | immich | `dgh1818/immich_ohos` |
 | `legado-harmony` | 1.0.6.218 | 开源阅读 | `mgz0227/legado-Harmony` |
 | `livify-ohos` | 1.1.0 | 聚映 | `yabi-zzh/livify-ohos` |
 | `localsend-ohos` | 1.17.2 | LocalSend | `Aloereed/localsend-ohos` |
@@ -113,7 +112,7 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | `neon-ohos` | 1.0.0 | Neon | `shokakucarrier/neon-ohos` |
 | `next2v` | 1.0.14 | Next2V | `honjow/Next2V` |
 | `nexte` | 1.3.10 | NextE | `erosTeam/NextE` |
-| `nexus-vpn-harmonyos` | 0.9.2 | Nexus | `xiaoli8571/Nexus-VPN-HarmonyOS` |
+| `nexus-vpn-harmonyos` | 0.9.5 | Nexus | `xiaoli8571/Nexus-VPN-HarmonyOS` |
 | `niceleep` | 1.1.0 | 响入睡 | `qinshah/niceleep` |
 | `nipaplay-reload` | 2.0.0 | NipaPlay | `AimesSoft/NipaPlay-Reload` |
 | `ohentai` | 0.5.4 | Ohentai | `Ibukitofu/Ohentai` |
@@ -140,7 +139,7 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | `usbarc` | 1.0.1 | USBArc | `RockyMtnWolf/USBArc` |
 | `vlc-qt6-ohos` | 3.0.21 | VLC播放器 | `Aloereed/vlc-qt6-ohos` |
 
-合计 105 个 cask，未收录 25 个条目。
+合计 104 个 cask，未收录 26 个条目。
 
 ### 未收录的条目
 
@@ -163,6 +162,7 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | 存好 | 仓库没有可用的 Release |
 | Scrcpy | Release 里没有 .hap 或 .app 资产 |
 | ArkDO | 仓库没有可用的 Release |
+| immich | Release 里没有 .hap 或 .app 资产 |
 | 轻阅读 | Release 里没有 .hap 或 .app 资产 |
 | KeePassHO | Release 里没有 .hap 或 .app 资产 |
 | KDAuth | Release 里没有 .hap 或 .app 资产 |
