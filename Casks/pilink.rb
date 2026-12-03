@@ -1,8 +1,8 @@
 cask "pilink" do
-  version "1.2.1"
-  sha256 arm64_linux: "0d35ecd9e8efff275dc80ff2f0f10c97238ef944108734ed43f2cee7be4ab999"
+  version "1.2.2"
+  sha256 arm64_linux: "3329d5d96b64063720e04b3119a807647afaaf1a95a019ce4b1c7b234e300b56"
 
-  url "https://github.com/chai2shi-spec/pilink/releases/download/v#{version}/pilink1.2.1.hap"
+  url "https://github.com/chai2shi-spec/pilink/releases/download/v#{version}/pilink1.2.2.hap"
   name "Pilink"
   desc "鸿蒙 B 站第三方视频播放器"
   homepage "https://github.com/chai2shi-spec/pilink"
@@ -16,5 +16,5 @@ cask "pilink" do
   depends_on :linux
   container type: :naked
 
-  ohos_app "pilink1.2.1.hap"
+  ohos_app "pilink1.2.2.hap"
 end

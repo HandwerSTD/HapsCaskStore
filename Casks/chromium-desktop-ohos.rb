@@ -1,6 +1,6 @@
 cask "chromium-desktop-ohos" do
-  version "1.0.6"
-  sha256 arm64_linux: "4b58053b8dec06311e7ff757d05b5d9916e138280f3edc542b4d293e4cf9c3b2"
+  version "1.0.7"
+  sha256 arm64_linux: "427825a97726f1ed578c15fb2c0c17eb605c954bd44d803bdadc3d951b6d3484"
 
   url "https://github.com/nimmi114514/chromium-desktop-ohos/releases/download/v#{version}/chromium-default-unsigned.hap"
   name "Chromium Desktop"

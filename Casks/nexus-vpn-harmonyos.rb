@@ -1,8 +1,8 @@
 cask "nexus-vpn-harmonyos" do
-  version "0.9.5"
-  sha256 arm64_linux: "e198aafec591f1cdb3e24131f015a7c6f07749942025fec9a22adf66a4baf061"
+  version "0.9.7"
+  sha256 arm64_linux: "6ec1e6b39f841af94d8cd740b46497e44069dce7a95c9f0b76ca646950466f42"
 
-  url "https://github.com/xiaoli8571/Nexus-VPN-HarmonyOS/releases/download/v#{version}/TunBox-0.9.5-unsigned.hap"
+  url "https://github.com/xiaoli8571/Nexus-VPN-HarmonyOS/releases/download/v#{version}/TunBox-0.9.7-unsigned.hap"
   name "Nexus"
   desc "鸿蒙原生代理客户端，Mihomo 内核进程内嵌 TUN"
   homepage "https://github.com/xiaoli8571/Nexus-VPN-HarmonyOS"
@@ -16,5 +16,5 @@ cask "nexus-vpn-harmonyos" do
   depends_on :linux
   container type: :naked
 
-  ohos_app "TunBox-0.9.5-unsigned.hap"
+  ohos_app "TunBox-0.9.7-unsigned.hap"
 end

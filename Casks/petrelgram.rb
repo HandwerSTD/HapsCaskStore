@@ -1,8 +1,8 @@
 cask "petrelgram" do
-  version "1.6.5"
-  sha256 arm64_linux: "3d87950d229ed762a86ad8430b270169ea4733dd170ea9cacccbb50ee7d6d47e"
+  version "1.6.6"
+  sha256 arm64_linux: "94842cd885c1b724eb8fb9da5660de0d6fc24ce11280800f33db1d10a67f2fcf"
 
-  url "https://github.com/miramira8295/Petrelgram/releases/download/v#{version}/Petrelgram-1.6.5-unsigned.app.hap"
+  url "https://github.com/miramira8295/Petrelgram/releases/download/v#{version}/Petrelgram-1.6.6-unsigned.app.hap"
   name "Petrelgram"
   desc "第三方鸿蒙版，基于 TDLib 的 Telegram 客户端，支持多账号与音视频通话"
   homepage "https://github.com/miramira8295/Petrelgram"
@@ -16,5 +16,5 @@ cask "petrelgram" do
   depends_on :linux
   container type: :naked
 
-  ohos_app "Petrelgram-1.6.5-unsigned.app.hap"
+  ohos_app "Petrelgram-1.6.6-unsigned.app.hap"
 end

@@ -1,8 +1,8 @@
 cask "venhm" do
-  version "1.0.11"
-  sha256 arm64_linux: "93cdbc3a31f8037bb5ecc5f9ebbbe40e94df4eb73a5c4621f7b211b6d802fca7"
+  version "1.0.12"
+  sha256 arm64_linux: "247f14cb4085fb73ff93a43b9496b737a844ea4cad6a4c61374e1bf2f7eeda0a"
 
-  url "https://github.com/CangShui/VenHM/releases/download/v#{version}/VenHM-1.0.11-signed.hap"
+  url "https://github.com/CangShui/VenHM/releases/download/v#{version}/VenHM-1.0.12-signed.hap"
   name "VenHM"
   desc "支持多源换源的鸿蒙原生漫画阅读器"
   homepage "https://github.com/CangShui/VenHM"
@@ -16,5 +16,5 @@ cask "venhm" do
   depends_on :linux
   container type: :naked
 
-  ohos_app "VenHM-1.0.11-signed.hap"
+  ohos_app "VenHM-1.0.12-signed.hap"
 end

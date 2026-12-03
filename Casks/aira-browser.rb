@@ -1,8 +1,8 @@
 cask "aira-browser" do
-  version "3.9.7"
-  sha256 arm64_linux: "2916a3778f33d0814a1311433158eec1c9b7e913506e9dc9616b798c2bc65797"
+  version "4.9.11"
+  sha256 arm64_linux: "c6d7de3de1202c999e49ec6a6584b68e61d86e482c5cdb4fceff2fe833564429"
 
-  url "https://github.com/mason173/aira-browser/releases/download/v#{version}/Aira-community-v3.9.7-1000585-default-unsigned.hap"
+  url "https://github.com/mason173/aira-browser/releases/download/v#{version}/Aira-community-v4.9.11-1000601-default-unsigned.hap"
   name "Aira"
   desc "开源的鸿蒙 NEXT 浏览器"
   homepage "https://github.com/mason173/aira-browser"
@@ -16,5 +16,5 @@ cask "aira-browser" do
   depends_on :linux
   container type: :naked
 
-  ohos_app "Aira-community-v3.9.7-1000585-default-unsigned.hap"
+  ohos_app "Aira-community-v4.9.11-1000601-default-unsigned.hap"
 end
