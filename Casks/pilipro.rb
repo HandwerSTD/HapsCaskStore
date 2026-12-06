@@ -1,8 +1,8 @@
 cask "pilipro" do
-  version "2.2.1.261204"
-  sha256 arm64_linux: "ed505a67fd9acce37a579815bad0532acf32c9f9fa0525fd513f93680348c3c9"
+  version "2.2.1.261207"
+  sha256 arm64_linux: "f127c68a175412d080308631deb44d2c0683fc6c583f12a0d2508bef2f1edcc5"
 
-  url "https://github.com/Oearawa/PiliPro/releases/download/#{version}/PiliPro-2.2.1.261204-unsigned.hap"
+  url "https://github.com/Oearawa/PiliPro/releases/download/#{version}/PiliPro-2.2.1.261207-unsigned.hap"
   name "PiliPro"
   desc "基于 PiliPlus 的鸿蒙 B 站客户端"
   homepage "https://github.com/Oearawa/PiliPro"
@@ -16,5 +16,5 @@ cask "pilipro" do
   depends_on :linux
   container type: :naked
 
-  ohos_app "PiliPro-2.2.1.261204-unsigned.hap"
+  ohos_app "PiliPro-2.2.1.261207-unsigned.hap"
 end

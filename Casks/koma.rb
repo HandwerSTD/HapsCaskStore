@@ -1,8 +1,8 @@
 cask "koma" do
-  version "1.7.4"
-  sha256 arm64_linux: "c8a7f87d319145c464f06db96c001a1062d9bcbc829ac1eac0a5a40ae532f599"
+  version "1.7.5"
+  sha256 arm64_linux: "57ae75eb576bf9853e5cdbcbe2d4e9ad31a3755a71706afb645ebc167b6cb260"
 
-  url "https://github.com/honjow/Koma/releases/download/v#{version}/Koma_1.7.4_ohos-release-unsigned.hap"
+  url "https://github.com/honjow/Koma/releases/download/v#{version}/Koma_1.7.5_ohos-release-unsigned.hap"
   name "Koma"
   desc "鸿蒙原生多源漫画书架与阅读器"
   homepage "https://github.com/honjow/Koma"
@@ -16,5 +16,5 @@ cask "koma" do
   depends_on :linux
   container type: :naked
 
-  ohos_app "Koma_1.7.4_ohos-release-unsigned.hap"
+  ohos_app "Koma_1.7.5_ohos-release-unsigned.hap"
 end

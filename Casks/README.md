@@ -42,13 +42,13 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | `harmonic` | 2.1.7 | Harmonic | `shanyan-wcx/Harmonic` |
 | `harmonyx` | 4.2.8 | Harmony X | `haohaoai0/HarmonyX` |
 | `hlib` | 1.0.1 | 海阅 | `LZZLHY/hlib` |
-| `hmos-qwitter` | 1.0.3 | Qwitter | `llnode/hmos-qwitter` |
+| `hmos-qwitter` | 1.0.5 | Qwitter | `llnode/hmos-qwitter` |
 | `home-cloud-shield` | 0.1.4 | 栖云盾 | `Tlntin/home-cloud-shield` |
 | `homl` | 1.1.0 | HOML启动器 | `xiaobaigroup/HOML` |
 | `hx360e` | 1.0.2 | HX360E | `1440196924/HX360E` |
 | `jellyfin-harmonyos` | 1.0.4 | JellyFin | `chashaochang/JellyFin_HarmonyOS` |
 | `kazumi` | 2.4.6 | Kazumi | `ErBWs/Kazumi` |
-| `koma` | 1.7.4 | Koma | `honjow/Koma` |
+| `koma` | 1.7.5 | Koma | `honjow/Koma` |
 | `libretv-for-harmonyos` | 2.3.6 | LibreTV | `panhaichen-creator/LibreTV-for-HarmonyOS` |
 | `linysbrowser-next` | 2.1.1 | 冲浪喵 | `awaLiny2333/LinysBrowser_NEXT` |
 | `lnga-harmony` | 1.3.2 | LNGA | `apap6628114/lnga_harmony` |
@@ -69,11 +69,11 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | `pilink` | 1.2.3 | Pilink | `chai2shi-spec/pilink` |
 | `piliplus` | 2.2.1 | PiliPlus | `dev4harmony/PiliPlus` |
 | `piliplusx` | 1.1.6.4 | PiliPlusX | `cnctem/PiliPlusX` |
-| `pilipro` | 2.2.1.261204 | PiliPro | `Oearawa/PiliPro` |
+| `pilipro` | 2.2.1.261207 | PiliPro | `Oearawa/PiliPro` |
 | `quietstart` | 1.3.2 | 轻启 | `thx853068675-dev/quietstart` |
 | `s1-orange` | 1.5.6 | S1 Orange | `wly5556/S1-Orange` |
 | `tailscale-ohos` | 0.3.19 | Tailscale | `flypigJ/Tailscale-OHOS` |
-| `tiktoh` | 0.3.5 | TikToh | `DUDUXXR2/tiktoh` |
+| `tiktoh` | 0.3.8 | TikToh | `DUDUXXR2/tiktoh` |
 | `tunnelark` | 1.1.3 | 隧舟 TunnelArk | `RockyMtnWolf/TunnelArk` |
 | `venhm` | 1.0.12 | VenHM | `CangShui/VenHM` |
 | `vhome-release` | 2.6.14 | VHome (vae＋) | `muleos/VHome-release` |
@@ -81,7 +81,7 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | `view-public` | 2.0.0 | 微博 | `wuqiangroy/view-public` |
 | `winehua` | 1.0.32 | 万花 | `winehua/WineHua` |
 | `wpixelgram-for-harmonyos` | 0.1.0 | Wpixelgram | `1055235342/Wpixelgram-for-HarmonyOS` |
-| `yourpipe` | 0.7.2-1000035 | YourPipe | `Ember5843/YourPipe` |
+| `yourpipe` | 0.7.2-1000036 | YourPipe | `Ember5843/YourPipe` |
 | `yuanchu-tec-jmcomic-harmonyos` | 1.1.0 | JMComic | `YuanChu-Tec/JMComic-HarmonyOS` |
 | `zhihu-plus-plus-hmos` | 0.6.0 | 知乎++ | `zhuoyi233/zhihu-plus-plus-HMOS` |
 
@@ -98,7 +98,7 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | `ds-bot-harmonyos` | 0.3.10 | DS-Bot-HarmonyOS | `DingXiaoWu0512/DS-Bot-HarmonyOS` |
 | `ecohub-for-ohos` | 1.4.9 | EcoHub | `fe-spark/EcoHub-for-OHOS` |
 | `fmphoto` | 1.4.2.12 | 飞马相册 | `jonas-pi/FMphoto` |
-| `freshrss-harmony` | 2.56 | FreshRSS | `wtronfi/FreshRSS-Harmony` |
+| `freshrss-harmony` | 2.57 | FreshRSS | `wtronfi/FreshRSS-Harmony` |
 | `harflix` | 1.0.6 | Harflix | `Actrlq/Harflix` |
 | `harmony-kslmkf-karing-hap` | 1.11.1 | Karing | `ks-lm-kf/harmony-kslmkf-karing-hap` |
 | `harmony-os-wireguard-client` | 1.3.4 | HarmonyOS WireGuard Client | `volcano911/harmony-OS-wireguard-client` |

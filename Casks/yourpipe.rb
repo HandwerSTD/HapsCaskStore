@@ -1,8 +1,8 @@
 cask "yourpipe" do
-  version "0.7.2-1000035"
-  sha256 arm64_linux: "5a04687793501a0c2556fc5e0f5e14468f62c5dd192a93ebf335e5f8f74e8d3f"
+  version "0.7.2-1000036"
+  sha256 arm64_linux: "b9dafbd2247cd2d093ca78ffb60be7ef8a09701d5a3a646e042c90d92225b763"
 
-  url "https://github.com/Ember5843/YourPipe/releases/download/v#{version}/YourPipe-v0.7.2-1000035-unsigned.hap"
+  url "https://github.com/Ember5843/YourPipe/releases/download/v#{version}/YourPipe-v0.7.2-1000036-unsigned.hap"
   name "YourPipe"
   desc "基于NewPipe Extractor的鸿蒙YouTube客户端"
   homepage "https://github.com/Ember5843/YourPipe"
@@ -16,5 +16,5 @@ cask "yourpipe" do
   depends_on :linux
   container type: :naked
 
-  ohos_app "YourPipe-v0.7.2-1000035-unsigned.hap"
+  ohos_app "YourPipe-v0.7.2-1000036-unsigned.hap"
 end
