@@ -66,14 +66,14 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | `noyacg` | 1.0.1 | NoyACG | `Oearawa/NoyACG` |
 | `ohsidian` | latest | OHsidian | `HanversionOvO/OHSidian` |
 | `pilinara` | 2.6.2 | PiliNara | `dev4harmony/PiliNara` |
-| `pilink` | 1.2.3 | Pilink | `chai2shi-spec/pilink` |
+| `pilink` | 1.2.4 | Pilink | `chai2shi-spec/pilink` |
 | `piliplus` | 2.2.1 | PiliPlus | `dev4harmony/PiliPlus` |
 | `piliplusx` | 1.1.6.4 | PiliPlusX | `cnctem/PiliPlusX` |
 | `pilipro` | 2.2.1.261207 | PiliPro | `Oearawa/PiliPro` |
-| `quietstart` | 1.3.2 | 轻启 | `thx853068675-dev/quietstart` |
+| `quietstart` | 1.3.3 | 轻启 | `thx853068675-dev/quietstart` |
 | `s1-orange` | 1.5.6 | S1 Orange | `wly5556/S1-Orange` |
 | `tailscale-ohos` | 0.3.19 | Tailscale | `flypigJ/Tailscale-OHOS` |
-| `tiktoh` | 0.3.8 | TikToh | `DUDUXXR2/tiktoh` |
+| `tiktoh` | 0.4.0 | TikToh | `DUDUXXR2/tiktoh` |
 | `tunnelark` | 1.1.3 | 隧舟 TunnelArk | `RockyMtnWolf/TunnelArk` |
 | `venhm` | 1.0.12 | VenHM | `CangShui/VenHM` |
 | `vhome-release` | 2.6.14 | VHome (vae＋) | `muleos/VHome-release` |
@@ -98,7 +98,7 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | `ds-bot-harmonyos` | 0.3.10 | DS-Bot-HarmonyOS | `DingXiaoWu0512/DS-Bot-HarmonyOS` |
 | `ecohub-for-ohos` | 1.4.9 | EcoHub | `fe-spark/EcoHub-for-OHOS` |
 | `fmphoto` | 1.4.2.12 | 飞马相册 | `jonas-pi/FMphoto` |
-| `freshrss-harmony` | 2.57 | FreshRSS | `wtronfi/FreshRSS-Harmony` |
+| `freshrss-harmony` | 2.59 | FreshRSS | `wtronfi/FreshRSS-Harmony` |
 | `harflix` | 1.0.6 | Harflix | `Actrlq/Harflix` |
 | `harmony-kslmkf-karing-hap` | 1.11.1 | Karing | `ks-lm-kf/harmony-kslmkf-karing-hap` |
 | `harmony-os-wireguard-client` | 1.3.4 | HarmonyOS WireGuard Client | `volcano911/harmony-OS-wireguard-client` |
@@ -112,13 +112,13 @@ cask token 取上游下载仓库名，重名时加上各自的 owner 前缀。
 | `neon-ohos` | 1.0.0 | Neon | `shokakucarrier/neon-ohos` |
 | `next2v` | 1.0.14 | Next2V | `honjow/Next2V` |
 | `nexte` | 1.4.0 | NextE | `erosTeam/NextE` |
-| `nexus-vpn-harmonyos` | 0.9.7 | Nexus | `xiaoli8571/Nexus-VPN-HarmonyOS` |
+| `nexus-vpn-harmonyos` | 0.9.9.1 | Nexus | `xiaoli8571/Nexus-VPN-HarmonyOS` |
 | `niceleep` | 1.1.0 | 响入睡 | `qinshah/niceleep` |
 | `nipaplay-reload` | 2.0.0 | NipaPlay | `AimesSoft/NipaPlay-Reload` |
 | `ohentai` | 0.5.4 | Ohentai | `Ibukitofu/Ohentai` |
 | `petrelgram` | 1.6.8 | Petrelgram | `miramira8295/Petrelgram` |
 | `picacomic-ohos` | 5.1.3 | Pica Comic | `nimmi114514/PicaComic_ohos` |
-| `pinmony` | 3.2.0 | Pinmony | `Torotar/Pinmony` |
+| `pinmony` | 3.3.0 | Pinmony | `Torotar/Pinmony` |
 | `pixez-flutter-ohos` | 0.9.114 | PixEz | `bgli100/pixez-flutter-ohos` |
 | `pokedex-next` | 1.0.0 | 宝可梦图鉴 | `Luxcis/Pokedex_Next` |
 | `shuati` | ShuaTi | 刷题宝 | `xiaomoHM/ShuaTi` |

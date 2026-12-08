@@ -1,8 +1,8 @@
 cask "freshrss-harmony" do
-  version "2.57"
-  sha256 arm64_linux: "9f45a331cdb801c0df353d4fe733d58a13002ef6236524bcd4573daac94d87a2"
+  version "2.59"
+  sha256 arm64_linux: "08c8c1a17fb1c43c533dc2396a73229aacb9311d259f123e622b505166514fea"
 
-  url "https://github.com/wtronfi/FreshRSS-Harmony/releases/download/#{version}/FreshRSS-2.57-2026120601-unsigned.hap"
+  url "https://github.com/wtronfi/FreshRSS-Harmony/releases/download/#{version}/FreshRSS-2.59-2026120740-unsigned.hap"
   name "FreshRSS"
   desc "自托管 FreshRSS 鸿蒙客户端，支持离线阅读"
   homepage "https://github.com/wtronfi/FreshRSS-Harmony"
@@ -16,5 +16,5 @@ cask "freshrss-harmony" do
   depends_on :linux
   container type: :naked
 
-  ohos_app "FreshRSS-2.57-2026120601-unsigned.hap"
+  ohos_app "FreshRSS-2.59-2026120740-unsigned.hap"
 end

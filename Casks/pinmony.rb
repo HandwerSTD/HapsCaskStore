@@ -1,6 +1,6 @@
 cask "pinmony" do
-  version "3.2.0"
-  sha256 arm64_linux: "b3664f4db9be4ebf8bf3a5d5d0565862ed28d3fac63a107dfb01f597a29de86e"
+  version "3.3.0"
+  sha256 arm64_linux: "ecbd7a8523225dbed7b2f037a58751abbff7538b13a31f64a577bc6e069576ec"
 
   url "https://github.com/Torotar/Pinmony/releases/download/v#{version}/entry-default-unsigned.hap"
   name "Pinmony"

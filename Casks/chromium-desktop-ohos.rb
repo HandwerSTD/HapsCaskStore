@@ -1,8 +1,8 @@
 cask "chromium-desktop-ohos" do
   version "1.0.7"
-  sha256 arm64_linux: "427825a97726f1ed578c15fb2c0c17eb605c954bd44d803bdadc3d951b6d3484"
+  sha256 arm64_linux: "709fa46af681bf220dbca4d028e2028d940aef909cb843c4102c5fccd67ab128"
 
-  url "https://github.com/nimmi114514/chromium-desktop-ohos/releases/download/v#{version}/chromium-default-unsigned.hap"
+  url "https://github.com/nimmi114514/chromium-desktop-ohos/releases/download/v#{version}/Chromium_phone_unsigned.hap"
   name "Chromium Desktop"
   desc "鸿蒙平板与电脑上的 Chromium 桌面浏览器"
   homepage "https://github.com/nimmi114514/chromium-desktop-ohos"
@@ -16,5 +16,5 @@ cask "chromium-desktop-ohos" do
   depends_on :linux
   container type: :naked
 
-  ohos_app "chromium-default-unsigned.hap"
+  ohos_app "Chromium_phone_unsigned.hap"
 end
